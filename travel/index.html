@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>여행기 — Joon Myung Kang</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, "Segoe UI", "Malgun Gothic", sans-serif; background: #f7f5f0; color: #22252a; }
+  @media (prefers-color-scheme: dark) { body { background: #17181c; color: #e8e6e1; } .card { background: #22242a !important; border-color: #34363e !important; } .meta { color: #a7a49c !important; } }
+  header { max-width: 880px; margin: 0 auto; padding: 56px 20px 8px; }
+  header h1 { font-size: 34px; margin: 0 0 8px; letter-spacing: -0.5px; }
+  header p { margin: 0; color: #6d6a61; font-size: 16px; line-height: 1.6; }
+  main { max-width: 880px; margin: 0 auto; padding: 24px 20px 40px; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
+  .card { background: #ffffff; border: 1px solid #e4e0d6; border-radius: 14px; overflow: hidden; }
+  .cover { height: 180px; display: flex; align-items: flex-end; padding: 14px 16px; color: #fff; font-weight: 600; font-size: 15px; text-shadow: 0 1px 6px rgba(0,0,0,.45); }
+  .cover.yosemite { background: linear-gradient(160deg, #5b7a99 0%, #33475c 55%, #1f2c3a 100%); }
+  .cover.palm { background: linear-gradient(160deg, #d9a05b 0%, #b06a3b 60%, #6e3f24 100%); }
+  .body { padding: 16px; }
+  .body h2 { margin: 0 0 6px; font-size: 19px; }
+  .meta { color: #6d6a61; font-size: 14px; line-height: 1.55; margin: 0 0 12px; }
+  .badge { display: inline-block; font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px; background: #eef3e6; color: #4a6420; border: 1px solid #cfdcbc; }
+  .badge.plan { background: #fdf1e0; color: #8a5a12; border-color: #ecd3a8; }
+  footer { max-width: 880px; margin: 0 auto; padding: 0 20px 48px; color: #8a877e; font-size: 13px; line-height: 1.6; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<header>
+  <h1>여행기</h1>
+  <p>다녀온 여행을 사진과 이야기로 남깁니다. 사진은 Google Photos에서 고르고, 글은 그날의 기록으로 씁니다.</p>
+</header>
+<main>
+  <article class="card">
+    <div class="cover yosemite">Yosemite National Park</div>
+    <div class="body">
+      <h2>요세미티 카캠핑</h2>
+      <p class="meta">2026년 11월 2일 – 5일 · Upper Pines 캠핑장<br>솔로 카캠핑과 하이킹, 늦가을의 밸리</p>
+      <span class="badge">대표 사진 선정 중</span>
+    </div>
+  </article>
+  <article class="card">
+    <div class="cover palm">Palm Desert, California</div>
+    <div class="body">
+      <h2>팜데저트 골프 여행</h2>
+      <p class="meta">2027년 1월 22일 – 31일 예정 · La Quinta<br>아내와 함께하는 겨울 골프 여행</p>
+      <span class="badge plan">예정</span>
+    </div>
+  </article>
+</main>
+<footer>
+  Joon Myung Kang · 사진의 저작권은 촬영자에게 있습니다. 각 여행기는 대표 사진과 함께 순차적으로 채워집니다.
+</footer>
+</body>
+</html>
