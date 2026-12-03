@@ -21,7 +21,8 @@
   main { max-width: 880px; margin: 0 auto; padding: 16px 20px 40px; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 20px; }
   .card { background: #ffffff; border: 1px solid #e4e0d6; border-radius: 14px; overflow: hidden; }
   .cover { height: 180px; display: flex; align-items: flex-end; padding: 14px 16px; color: #fff; font-weight: 600; font-size: 15px; text-shadow: 0 1px 6px rgba(0,0,0,.45); }
-  .cover.yosemite { background: linear-gradient(160deg, #5b7a99 0%, #33475c 55%, #1f2c3a 100%); }
+  .cover.yosemite { background: #33475c url('https://drive.google.com/thumbnail?id=1k378W98DOlokt1mgJMheoGx20s2U-MAC&sz=w1200') center/cover no-repeat; }
+  a.cardlink { text-decoration: none; color: inherit; display: block; }
   .cover.palm { background: linear-gradient(160deg, #d9a05b 0%, #b06a3b 60%, #6e3f24 100%); }
   .body { padding: 16px; }
   .body h2 { margin: 0 0 6px; font-size: 19px; }
@@ -59,13 +60,15 @@
 <p class="empty" id="empty">해당하는 여행이 아직 없습니다.</p>
 <main id="grid">
   <article class="card" data-year="2026" data-region="미국" data-theme="캠핑">
+    <a class="cardlink" href="yosemite-2026-11.html">
     <div class="cover yosemite">Yosemite National Park</div>
     <div class="body">
       <h2>요세미티 카캠핑</h2>
       <p class="meta">2026년 11월 2일 – 5일 · Upper Pines 캠핑장<br>솔로 카캠핑과 하이킹, 늦가을의 밸리</p>
       <p class="tags">2026 · 미국 · 캠핑·하이킹</p>
-      <span class="badge">대표 사진 선정 중</span>
+      <span class="badge">게시됨 · 대표 사진 10장</span>
     </div>
+    </a>
   </article>
   <article class="card" data-year="2027" data-region="미국" data-theme="골프">
     <div class="cover palm">Palm Desert, California</div>
